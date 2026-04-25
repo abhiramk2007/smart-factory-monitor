@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Factory Monitor Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+  <h1>Factory Monitor Dashboard</h1>
+  <div id="liveClock"></div>
+</header>
+<main>
+  <section class="cards" id="conveyorCards"></section>
+
+  <section class="table-wrap">
+    <h2>Worker Status</h2>
+    <table>
+      <thead><tr><th>Worker Name</th><th>Conveyor</th><th>Status</th><th>Last Seen</th></tr></thead>
+      <tbody id="workerTableBody"></tbody>
+    </table>
+  </section>
+
+  <section class="charts">
+    <div class="card"><h3>Items Per Day</h3><canvas id="itemsChart"></canvas></div>
+    <div class="card"><h3>Average Current Draw</h3><canvas id="currentChart"></canvas></div>
+  </section>
+
+  <section class="alerts">
+    <h2>Active Alerts</h2>
+    <div id="alertsContainer"></div>
+  </section>
+</main>
+<footer>
+  <button id="reportBtn">Generate PDF Report</button>
+</footer>
+<script src="/dashboard.js"></script>
+</body>
+</html>

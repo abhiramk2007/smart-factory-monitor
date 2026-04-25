@@ -1,0 +1,15 @@
+com/factory/monitor/controller/ReportController.class
+com/factory/monitor/service/ReportService.class
+com/factory/monitor/service/WorkerService.class
+com/factory/monitor/FactoryMonitorApplication.class
+com/factory/monitor/repository/SensorRepository.class
+com/factory/monitor/controller/SensorController.class
+com/factory/monitor/service/AlertService.class
+com/factory/monitor/controller/DashboardController.class
+com/factory/monitor/model/SensorData.class
+com/factory/monitor/service/SensorService.class
+com/factory/monitor/controller/TestDataLoader.class
+com/factory/monitor/repository/WorkerRepository.class
+com/factory/monitor/controller/WorkerController.class
+com/factory/monitor/model/Alert.class
+com/factory/monitor/model/WorkerEvent.class
